@@ -1,0 +1,3 @@
+*.csv
+/patterns/*.csv
+/utils/__pycache__/*
